@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JONATHAN TECH WORLD</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">JONATHAN <span>TECH WORLD</span></div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#courses">Courses</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Welcome to <span>Jonathan Tech World</span></h1>
+
+            <p>
+                Learn HTML, CSS and JavaScript from beginner
+                to professional level. Start your journey
+                into frontend web development today.
+            </p>
+
+            <a href="#courses" class="btn">Explore Courses</a>
+        </div>
+    </section>
+
+    <section class="courses" id="courses">
+        <h2>Our Frontend Development Courses</h2>
+        <p class="subtitle">
+            Choose a course and start learning today.
+        </p>
+
+        <div class="course-container">
+
+            <div class="course-card">
+                <h3>HTML COURSE</h3>
+                <p>
+                    Learn the foundation of website development.
+                    Understand HTML tags, headings, paragraphs,
+                    links, images, tables and forms.
+                </p>
+                <h4>₦15,000</h4>
+                <button onclick="showCourse('HTML')">
+                    View Course
+                </button>
+            </div>
+
+            <div class="course-card">
+                <h3>CSS COURSE</h3>
+                <p>
+                    Learn how to style websites using colors,
+                    backgrounds, layouts, Flexbox, Grid and
+                    responsive web design.
+                </p>
+                <h4>₦15,000</h4>
+                <button onclick="showCourse('CSS')">
+                    View Course
+                </button>
+            </div>
+
+            <div class="course-card">
+                <h3>JAVASCRIPT COURSE</h3>
+                <p>
+                    Learn programming fundamentals, variables,
+                    functions, events, DOM manipulation and
+                    interactive website development.
+                </p>
+                <h4>₦15,000</h4>
+                <button onclick="showCourse('JAVASCRIPT')">
+                    View Course
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <h2>About Jonathan Tech World</h2>
+        <p>
+            Jonathan Tech World is an online technology
+            learning platform created to help beginners
+            develop practical frontend web development skills.
+            Our goal is to help students become confident
+            website developers.
+        </p>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2>Start Your Tech Journey Today</h2>
+        <p>Learn Today. Build Tomorrow. Become a Developer.</p>
+    </section>
+
+    <footer>
+        <p>© 2026 JONATHAN TECH WORLD. All Rights Reserved.</p>
+    </footer>
+
+    <!-- Course and Payment Popup -->
+    <div class="popup" id="coursePopup">
+        <div class="popup-content">
+            <span class="close" onclick="closePopup()">&times;</span>
+
+            <div id="popupDetails"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

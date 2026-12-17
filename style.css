@@ -1,0 +1,277 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #080d19;
+    color: white;
+}
+
+/* HEADER */
+
+header {
+    background: #111a2c;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 21px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #6495ff;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #6495ff;
+}
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 450px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 20px;
+    background: linear-gradient(
+        135deg,
+        #101b35,
+        #172b50,
+        #281c48
+    );
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.hero h1 {
+    font-size: 43px;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #6495ff;
+}
+
+.hero p {
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+    color: #d1d9e9;
+}
+
+.btn {
+    display: inline-block;
+    background: #477fff;
+    padding: 14px 25px;
+    color: white;
+    text-decoration: none;
+    border-radius: 7px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #7656e8;
+}
+
+/* COURSES */
+
+.courses {
+    padding: 70px 7%;
+    text-align: center;
+}
+
+.courses h2,
+.about h2,
+.contact h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.subtitle {
+    color: #aab5ca;
+    margin-bottom: 40px;
+}
+
+.course-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.course-card {
+    background: #142039;
+    padding: 30px 22px;
+    border-radius: 12px;
+    border: 1px solid #293b5e;
+    transition: 0.3s;
+}
+
+.course-card:hover {
+    transform: translateY(-8px);
+    border-color: #6495ff;
+}
+
+.course-card h3 {
+    color: #6495ff;
+    margin-bottom: 20px;
+}
+
+.course-card p {
+    color: #c2cce0;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.course-card h4 {
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.course-card button {
+    background: #477fff;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.course-card button:hover {
+    background: #7656e8;
+}
+
+/* ABOUT */
+
+.about {
+    background: #111a2c;
+    text-align: center;
+    padding: 70px 10%;
+}
+
+.about p {
+    max-width: 750px;
+    margin: auto;
+    color: #c2cce0;
+    line-height: 1.8;
+}
+
+/* CONTACT */
+
+.contact {
+    text-align: center;
+    padding: 70px 20px;
+}
+
+/* FOOTER */
+
+footer {
+    background: #050912;
+    padding: 25px;
+    text-align: center;
+    color: #aab5ca;
+}
+
+/* POPUP */
+
+.popup {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.85);
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+}
+
+.popup-content {
+    background: #142039;
+    padding: 30px;
+    width: 100%;
+    max-width: 500px;
+    border-radius: 12px;
+    position: relative;
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+.close {
+    position: absolute;
+    right: 20px;
+    top: 10px;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+.popup-content h2 {
+    color: #6495ff;
+    margin-bottom: 20px;
+}
+
+.popup-content p {
+    line-height: 1.8;
+    color: #c2cce0;
+    margin-bottom: 15px;
+}
+
+.popup-content button {
+    background: #477fff;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav a {
+        margin: 0 6px;
+        font-size: 13px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .course-container {
+        grid-template-columns: 1fr;
+    }
+
+}
